@@ -1,0 +1,40 @@
+{
+  "name": "Digital Height Gauge",
+  "description": "A fine scribing tip travels along a graduated upright on a weighted bench foot.",
+  "image": "https://mazeparty.github.io/inspection-works/gallery/gauge.jpg",
+  "external_url": "https://mazeparty.github.io/inspection-works/gauge.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Inspection Works"
+    },
+    {
+      "trait_type": "Studio",
+      "value": "LlamaChat Local"
+    },
+    {
+      "trait_type": "NFT status",
+      "value": "Unminted"
+    },
+    {
+      "trait_type": "X (mm)",
+      "display_type": "number",
+      "value": 256
+    },
+    {
+      "trait_type": "Y (mm)",
+      "display_type": "number",
+      "value": 237
+    },
+    {
+      "trait_type": "Z (mm)",
+      "display_type": "number",
+      "value": 698
+    },
+    {
+      "trait_type": "Triangles",
+      "display_type": "number",
+      "value": 12886
+    }
+  ]
+}

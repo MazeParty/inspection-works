@@ -1,0 +1,40 @@
+{
+  "name": "Inspection Console",
+  "description": "A mobile workstation pairs a measurement display with hand controls and a recessed keyboard.",
+  "image": "https://mazeparty.github.io/inspection-works/gallery/station.jpg",
+  "external_url": "https://mazeparty.github.io/inspection-works/station.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Inspection Works"
+    },
+    {
+      "trait_type": "Studio",
+      "value": "LlamaChat Local"
+    },
+    {
+      "trait_type": "NFT status",
+      "value": "Unminted"
+    },
+    {
+      "trait_type": "X (mm)",
+      "display_type": "number",
+      "value": 710
+    },
+    {
+      "trait_type": "Y (mm)",
+      "display_type": "number",
+      "value": 737
+    },
+    {
+      "trait_type": "Z (mm)",
+      "display_type": "number",
+      "value": 1540
+    },
+    {
+      "trait_type": "Triangles",
+      "display_type": "number",
+      "value": 43400
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Optical Comparator",
+  "description": "A circular projection screen pairs a graduated reticle with a cross-slide stage.",
+  "image": "https://mazeparty.github.io/inspection-works/gallery/comparator.jpg",
+  "external_url": "https://mazeparty.github.io/inspection-works/comparator.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Inspection Works"
+    },
+    {
+      "trait_type": "Studio",
+      "value": "LlamaChat Local"
+    },
+    {
+      "trait_type": "NFT status",
+      "value": "Unminted"
+    },
+    {
+      "trait_type": "X (mm)",
+      "display_type": "number",
+      "value": 613
+    },
+    {
+      "trait_type": "Y (mm)",
+      "display_type": "number",
+      "value": 689
+    },
+    {
+      "trait_type": "Z (mm)",
+      "display_type": "number",
+      "value": 1663
+    },
+    {
+      "trait_type": "Triangles",
+      "display_type": "number",
+      "value": 45069
+    }
+  ]
+}

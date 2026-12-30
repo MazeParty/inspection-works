@@ -1,0 +1,40 @@
+{
+  "name": "Bridge Measuring Machine",
+  "description": "A moving bridge carries a vertical touch probe over a dark reference slab.",
+  "image": "https://mazeparty.github.io/inspection-works/gallery/cmm.jpg",
+  "external_url": "https://mazeparty.github.io/inspection-works/cmm.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Inspection Works"
+    },
+    {
+      "trait_type": "Studio",
+      "value": "LlamaChat Local"
+    },
+    {
+      "trait_type": "NFT status",
+      "value": "Unminted"
+    },
+    {
+      "trait_type": "X (mm)",
+      "display_type": "number",
+      "value": 1297
+    },
+    {
+      "trait_type": "Y (mm)",
+      "display_type": "number",
+      "value": 1750
+    },
+    {
+      "trait_type": "Z (mm)",
+      "display_type": "number",
+      "value": 2330
+    },
+    {
+      "trait_type": "Triangles",
+      "display_type": "number",
+      "value": 43356
+    }
+  ]
+}

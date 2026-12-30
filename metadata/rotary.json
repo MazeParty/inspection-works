@@ -1,0 +1,40 @@
+{
+  "name": "Rotary Index Table",
+  "description": "A low-profile rotary fixture centers work beneath the measuring bridge.",
+  "image": "https://mazeparty.github.io/inspection-works/gallery/rotary.jpg",
+  "external_url": "https://mazeparty.github.io/inspection-works/rotary.html",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "Inspection Works"
+    },
+    {
+      "trait_type": "Studio",
+      "value": "LlamaChat Local"
+    },
+    {
+      "trait_type": "NFT status",
+      "value": "Unminted"
+    },
+    {
+      "trait_type": "X (mm)",
+      "display_type": "number",
+      "value": 420
+    },
+    {
+      "trait_type": "Y (mm)",
+      "display_type": "number",
+      "value": 494
+    },
+    {
+      "trait_type": "Z (mm)",
+      "display_type": "number",
+      "value": 151
+    },
+    {
+      "trait_type": "Triangles",
+      "display_type": "number",
+      "value": 28245
+    }
+  ]
+}
